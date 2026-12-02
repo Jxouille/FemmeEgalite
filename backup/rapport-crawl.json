@@ -1,0 +1,4637 @@
+{
+  "debut": "2026-12-02T15:43:27.208697+00:00",
+  "fin": "2026-12-02T16:32:37.883825+00:00",
+  "pages_ok": 42,
+  "pages_total": 42,
+  "ressources_ok": 88,
+  "ressources_total": 407,
+  "octets_total": 16150499,
+  "echecs_internes": [
+    {
+      "url": "http://katstein.wifeo.com/images/b/bul/bulltein-1er-abonnement-.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "index.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/vis/visuel-migrants-18-dec25.png",
+      "kind": "media",
+      "error": "HTTP 503",
+      "referents": [
+        "index.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/vis/visuel-pe-tition-franchise-nov25.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "index.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cpc/CP-commun-PPL-RN-delit-de-sejour-irregulier-291025.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "index.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/AbonnementJournal.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "sabonner.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/u/une/Une-96.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "anciens-numros.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/som/Sommaire-96.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "anciens-numros.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/e95/E95-Une.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "anciens-numros.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/e93/E93-Edito.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "anciens-numros.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/e95/E95-Sommaire.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "anciens-numros.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bro/BrochureSalaires.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "supplment.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/voeux2018.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/eph/EPHADjanv18.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/voe/voeux2018.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/harcelement-sexuel-position-femmes-egalite-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "violences-faites-aux-femmes.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/vive-l-apl-mobilisations-octobre-2017-corrige.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/apl-flyer-central-campagne-unitiare-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communique-liberation-de-khalida-jarrar-khitam-saafin-tous-les-prisonniers-palestiniens.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/a-propos-du-droit-a-l-avortement-et-de-simone-veil.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/femmes-egalite-resultats-presidentielles-2017.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/amplifions-les-luttes-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/h/har/harcelementsexuel.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "violences-faites-aux-femmes.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/ban/banniere-apl.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/apl/APL2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fly/flyerapl.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/com/CommuniquPrisPalest120717.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/r/res/ResultatsPresidentielles2017.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1erMai17.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "pc-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/greve-carrefour-31mars2018.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "salariees-commerce-et-services.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/com/Communique20dec2017CGT.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "salariees-commerce-et-services.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/Tract20decCGT.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "salariees-commerce-et-services.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/apl/APL-9-dec-17.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/apl/APLmeeting30nov17.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/petitionaplcollectif.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/vivel-apl-affiche-couleur-r-gions-light.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/com/communiqueAPL3nov.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/viv/ViveLapl_appelCommun.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/aff/affiche-APL.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "vive-lapl.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/25nov17-violencesfemmes.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "violences-faites-aux-femmes.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/ega-12-septembre-final.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "ordonnances-macrons.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fly/FlyerOrdonnanceSep17.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "ordonnances-macrons.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/politique-mouvement-social-78.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/0-flyer-loi-el-khomri-national-corrige.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/2-communique-commun-du-8-juin-2016-1-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/4-affiche-votation-travail-2-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/5-bulletin-votation.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communiqueunitaire150616.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communiqu-unitaire-des-17-et-19-mai-2016-1-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-fe-el-khomri-relu-fr.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pdf/pdf-meeting-montreuil-23-mars-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/4-pages-el-khomri-1-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/art/articlePolitiqueE78.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/elk/ElKhomManif14juin16.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/vot/VotationTravail.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bul/BulletinVotation.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/d/dat/datauri-file.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mee/meeting13avr2016.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/TractElKhomri.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mee/meetingkhomri23mars16.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/flyer_8_fvrier_2014-FINAL.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/flyer-salaires-14-dc-dernire-version.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/1-dcemrbe-b-FdG-Matos-Affiche-131120-Marche-1er-dec.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/1-ecembre-FdG-Matos-Tract-131118-Marche-1er-decembre.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Intervantion-9-juin-revue.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/supplment_n68_A4.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Mots-dordres--9-JUIN-2013Corrige-1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2013-05-25-a-12.29.00.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/aff/affiche-marche.JPG",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/CP-marche-des-Femmes-f.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/aus/austerite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract_5mai.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract0505FdG2.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/exe_tract_femmes_fdg.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Position_Accord_dit_scurit_emploi.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/flyer.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fly/flyer2.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/2013-01-10-lettre-feministe-FDG-1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Appel.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/BON-Comde-Brochure.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/intervention-6-heures.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/vic/victoireMonop.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/h/hum/humanite-07-12.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract-Monoprix.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mon/Monop.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/can/cantinieres-stg1-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/can/cantinieres-stg2-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/licencielles.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Confe-769rence-sociale_Emploi-des-femmesa.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/PetitionSalaires.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/4-pages-Egalite-769-salariale-de-769cembre-2011.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Solidarite_Oxygene.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract-Part-Dieu-Lucie-Aubrac.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract-PDO-gre-768ve-24-12-11.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/article-campagne.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/suc/Succes-d-une-greve-exemplaire.1.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/suc/Succes-d-une-greve-exemplaire.2.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/com/communiqueegpro8mars18entier.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/exp/ExpoVF22av17.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/sal/Salaires14_12_13.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1er-decembre.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2013-11-23-a-18.16.57.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2013-11-23-a-18.20.32.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/9/9ju/9juin2013.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2013-05-25-a-12.28.01.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mar/marche5mai2013.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/tractFDG5mai2013.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/aus/AusteriteFDG.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fem/FemContreAusterite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/l/lal/la-lettre-f-1-fdg.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cou/Coutance22.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/i/inv/invit6Hfemmes.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/sti/Stickers02.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bad/badge1.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bad/badge2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bad/badge3.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/sti/Stickers01.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tit/TitrearticleCampagne.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/sti/Stickers03.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/i/img/IMG_3018.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/i/img/IMG_3025.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/12-avril-affiche-dfinitif.pdf",
+      "kind": "media",
+      "error": "HTTP 503",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract_verso-definitif.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-justice-fiscale.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Ptition-TVA.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Carte-Postale-TVA-V3.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tit/titreSite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "photos-egalite.php",
+        "amerique-latine.php",
+        "nos-permanences.php",
+        "page-3.php",
+        "page-4.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mar/Marche12avril2014.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/i/img/IMG_4181-1-.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2014-02-05-a-17.31.53.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pet/PetitionTVA.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/car/CartePostaleTVA.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Message-TSP-chinoises.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/TSP-TRACT-CGT.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/commmunique_sp.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/TractUnitaire1erSeptembre2012-1.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tractFDG1erseptembre.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tsp/TSPsuite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/AfficheLettrePremierMinistre.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/22-02-10.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/Manif13fev.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/Meetingsspap.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Lettre-commune-Premier-Ministre--01oct09-2.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pho/photo-1.JPG",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1ersept_1.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1ersept_2.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1ersept_3.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fdg/FDG1erSept.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/IMG_4257.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/5-novembre---Pour-le-site.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-rpression-syndicale.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/petition_nationale_pour_la_defense_et_la_promotion_des_libertes_syndicales.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "travailleuses-syndicalistes-en-lutte.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/trat-final-1er-fvrier2014.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "droits-des-femmes.php",
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/URGENT-Tract-position-23-novembre-version-finale.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "droits-des-femmes.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Action-Galeris-La-Fayette-1.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "droits-des-femmes.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Election-europenne-Femmes-Egalit.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/FDG-FEMINISTE.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/4pagesVdefinitive.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/ProjetFLYER1ermai2014_V2-1-revu-2CORRIGE.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Position-2metour-misenpage.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/POSITION-MUNICIPALES-2014.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Affiche-Meeting-Municipales-10-mars-2014.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Municipales_InterventionMeetingFdG10mars2014_Strasbourg.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/flyerlegisl12.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/BASTILLE_18_MARS.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fdg/FDGnanterre6avril.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fdg/FDG1.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fdg/FDG2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/4-pages-position-FG.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/eur/Europeenne2014.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fdg/FDGfeministe.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/eur/europeenne_feministe.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/1er/1erMAI2014.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mee/MeetingSTBG.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/18m/18marsFDG.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pho/photo.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Message_aux_grvistesSNCF.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/SNCF-20140615_tract_unitaire_6_jours.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-aux-usagers.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/CommuniquFteHumaCORRIGE.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/position.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/position6mai2012.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/FDGappel-2me-tour-des-Pre-769sidentielles.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/o/ota/OTAN_7mars2012.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/l/les/Les-Lilas-copie-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pos/position6mai2012.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/n/non/NON-a-l-Otan-IMG_2646.JPG",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "archives.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/f/fh2/fh2017.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "fh-2017.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars18_BilanParis.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars28_BilanComite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars18.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/texte-unitaire-8-mars-2018.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars18Affiche.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars18agenda.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars2018.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/e/e82/E82_art-polit.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2018.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/8-mars-tract.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "8-mars-2013.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/8marsBdx.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "notre-8-mars.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/tract8marsHD.p0001-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "notre-8-mars.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/tract8marsHD.p0002-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "notre-8-mars.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Message-aux-grevistes-de-la-faim-de-Latelec.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/2013-12-10-Petition-Latelec-2.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Mali_E68.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Mali.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tmoignages-Mali.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Mali-086-fvrier.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/l/lat/LATELEC-72118_526463864062499_414942213_n.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "afrique.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Maxima-a-Paris1-1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "amerique-latine.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/equateur.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "amerique-latine.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/annonce-permanences.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "nos-permanences.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tou/toutespermanences.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "nos-permanences.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communique-marche-justice-et-dignite-du-19mars.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/8-mars-eg79.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/formulaire-votation-nous-voulons-8-mars.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/revendications-8-mars-15022017-1-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communique-justice-pour-theo-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-el-khomri-9avr.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/loi-travail-tract-urif-9avril.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/f-8b8055e062-empty-fname.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-201603def.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/r/ren/rentreesociale1.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/r/ren/RentreeSociale2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/app/AppelIVG2017.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bil/BilanTheo.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/sit/site8mars.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars17nanterre.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/art/arton456-72d27.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/n/nan/nanterre.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/l/log/logoStopEtatUrgence.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/n/nig/ni-guerre.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-2.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/cn-tract-defense-droit-du-travail.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/message-grece-.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/s/ser/services-publics-4-pages-.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/g/gue/gueret-prog-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/g/gue/gueret-plan.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/man/Manif20Juin-Tract_Semaine_Europeenne_Grece-copie.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/rassemblement-12-05-2015.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/fnac-tract-110515.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/clic-p-senat-12-mai-2015-1-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communique-de-presse-wafa-charaf-du-20-avril.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/8-mars-intervention.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/intervention07avril.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/cn-flyer9avril2015regionparisienne-final.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/cn-communique-de-presse-07-avril-2015-final.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/cn-3a-final-meeting-macron-flyer.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/5h-avec-femmes-egalite2.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/8-mars-bordeaux-dimanche-29-mars-2.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/position-egalite-departementales.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/departementales-position-.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/PETITION-contre-lextension-du-travail-du-dimanche.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/w/wdi/Wdimanche.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/w/wdi/WdimchPetition.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communiqu3amacronfev2015.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars2015.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract-Egalitu00E9-16-du00E9cembre-1.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Carte-Postal-Pru00E9sident-de-la-Ru00E9publique--------recto-verso-Final-1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract_syriza_meeting-1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Syrisa_Janvier2015.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/15-01-15-LOI-MACRON-tract_urif_26_janvierBD.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/t/tra/tractIVG.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Communiquu00E9_10janvier2015.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/v/voe/vOEUX2015.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mug/MugsBJ.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Tract-Egalitu00E9---16-du00E9cembre--1.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-CLIC-P--Salaries-du-commerce-le-16-decembre-8-12-14.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/CN-UCIJ---tract_pour_le_18__signataires_au_12_du00E9cembre.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract-assemblu00E9e-pop-commerce.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Samedi-6-decembre-2014-Idf-Tract.-AC-PNO-RV.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Wafaa-Charaf---nov2014.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/tract_AAA_15_NOV_REGIONS.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/communiquu00E9-3a-hollande-version-finale.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Politique72.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Message-Kebayina-Burkina-faso.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/MANIFESTATION-DEVANT-L.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Bilan_Huma2014.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/FLYER-Fte-Humanit-Final--A5-2.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/dbats-Fte-Huma-2014--1.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mon/Monoprix-IMG_8794.JPG",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mon/MONOPRIX-IMG_8799.JPG",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/articleSituationPoE71.pdf",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bor/Bordeaux-10371502_694472203947874_6540962076878146785_n.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/Bordeaux-Message_aux_gr-vistesdELIOR.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/b/bor/Bordeaux-10406665_697776723617422_957883418562699242_n.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/MessageSENERVAL.doc",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cod/CodeTravail9nov.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/g/gue/Gueret4pages.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/g/gue/gueret.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/g/gre/Grece20juin.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/l/let/LettreWafa.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars15-1.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars15-2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ma/8mars15-3.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/7/7av/7avrilana.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/7/7av/7avriltable.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/7/7av/7avrilmacron.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/8/8ar/8ars15BDX.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/d/dep/Departementales2eTour.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mar/marchegrec.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/19j/19janv15Siryza2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mac/Macron1.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mac/Macron2.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mac/Macron3.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/17j/17janv2015IVG.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2015-01-10-a-16-17-39.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2015-01-08-a-20-54-02.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2015-01-01-a-19-42-10.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/m/mug/MUGS.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/ass/AssembleeCitoyenne.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2014-12-02-a-21-02-33.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/w/waf/Wafaa.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/1/15n/15novAusterite.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2014-11-06-a-23.41.10.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/p/pol/politiqueE72.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cli/clip_image002-3-.gif",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cli/clip_image004-2-.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/c/cap/Capture-d-ecran-2014-09-12-a-16.48.31.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/a/art/ArticlePoE71.png",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/images/i/int/intermittents.jpg",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-3.php"
+      ]
+    },
+    {
+      "url": "http://katstein.wifeo.com/documents/cn-flyer-ega-stop-etat-unrgence-1-et-revu-paris.docx",
+      "kind": "media",
+      "error": "HTTP 404",
+      "referents": [
+        "page-4.php"
+      ]
+    }
+  ],
+  "liens_externes": [
+    {
+      "url": "http://2.bp.blogspot.com/-7X7PCVLdOQw/UThygJmGXbI/AAAAAAAABYk/fMCv-S-nEwI/s1600/femmes+%25C3%25A9galit%25C3%25A9.png",
+      "kind": "lien",
+      "referents": [
+        "8-mars-2013.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://2.bp.blogspot.com/-7X7PCVLdOQw/UThygJmGXbI/AAAAAAAABYk/fMCv-S-nEwI/s200/femmes+%25C3%25A9galit%25C3%25A9.png",
+      "kind": "img",
+      "referents": [
+        "8-mars-2013.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://4.bp.blogspot.com/-v6zAifVFGv8/UThyduW2DyI/AAAAAAAABYc/_Uy_KCOYTdA/s1600/cgt.jpeg",
+      "kind": "img",
+      "referents": [
+        "8-mars-2013.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://8mars15h40.fr/",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "http://aveclesgrecs.com/2015/05/15/sp-de-syriza-les-lignes-rouges-du-gouvernement-sont-aussi-les-lignes-rouges-du-peuple-grec/",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://collectifantiguerre.org/spip.php?rubrique12&lang=fr",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://feministe.appels.frontdegauche.fr/",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://file:///Users/katmich/Downloads/CN%20AppelManif-AveclesGrecs15Fe%20vrier.pdf",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://fonts.googleapis.com/css?family=Julee|Montez|Rochester|Sansita+One|Tangerine|",
+      "kind": "link",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "http://images.supportduweb.com/buttons.php?frm=1&btn_type=54&txt=Haut%20de%20page",
+      "kind": "img",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://mypicpals.com/",
+      "kind": "lien",
+      "referents": [
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "archives.php",
+        "photos-egalite.php",
+        "8-mars-2018.php",
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://mypicpals.com/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "archives.php",
+        "photos-egalite.php",
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536129",
+      "kind": "lien",
+      "referents": [
+        "photos-egalite.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536768",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536826",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536846",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536848",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536913",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537107",
+      "kind": "lien",
+      "referents": [
+        "archives.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537638",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537639",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537640",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537644",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537729",
+      "kind": "lien",
+      "referents": [
+        "vive-lapl.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537869",
+      "kind": "lien",
+      "referents": [
+        "violences-faites-aux-femmes.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537962",
+      "kind": "lien",
+      "referents": [
+        "vive-lapl.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=538223",
+      "kind": "lien",
+      "referents": [
+        "8-mars-2018.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "http://picasaweb.google.com/s/c/bin/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "citations-de-clara-zetkin.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://picasaweb.google.fr/s/c/bin/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://s688668789.onlinehome.fr/videos",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://solidaritecajamarca.blogspot.fr/",
+      "kind": "lien",
+      "referents": [
+        "amerique-latine.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://vivelapl.org/",
+      "kind": "lien",
+      "referents": [
+        "pc-2017.php",
+        "vive-lapl.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.change.org/fr/p%c3%a9titions/militants-salari%c3%a9s-clients-signez-la-p%c3%a9tition-contre-le-licenciement-d-akila-%c3%a9lue-cgt-au-monoprix-roquette?utm_source=guides&utm_medium=email&utm_campaign=petition_created",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.collectif-maternite-des-lilas.org/",
+      "kind": "lien",
+      "referents": [
+        "archives.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.collectif3a.org/?p=227",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.collectif3a.org/?page_id=153",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.confemec.org/",
+      "kind": "lien",
+      "referents": [
+        "amerique-latine.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.cqfddutravail.org/",
+      "kind": "lien",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.dailymotion.com/embed/video/x1067o8",
+      "kind": "iframe",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ],
+      "status": 403
+    },
+    {
+      "url": "http://www.dailymotion.com/embed/video/x1qwfpb",
+      "kind": "iframe",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.dailymotion.com/embed/video/x2ev8b0?hideInfos=1",
+      "kind": "iframe",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 403
+    },
+    {
+      "url": "http://www.dailymotion.com/la-tele-de-gauche93",
+      "kind": "lien",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.dailymotion.com/swf/xcbvuw",
+      "kind": "embed",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.dailymotion.com/video/x1qwfpb_les-feministes-contre-les-politiques-d-austerite_news",
+      "kind": "lien",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.dailymotion.com/video/xcbvuw_on-bosse-ici-on-vit-ici-on-reste-i_news",
+      "kind": "lien",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.femmescontreausterite.com/",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-15.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-19.gif",
+      "kind": "img",
+      "referents": [
+        "notre-plate-forme.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-4.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-6.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-8.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.icone-gif.com/gif/webmaster/fleches/fleche-gif-084.gif",
+      "kind": "img",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.lemonde.fr/societe/article/2010/01/06/galette-vip-pour-les-sans-papiers_1288341_3224.html",
+      "kind": "lien",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.marche12avril.org/",
+      "kind": "lien",
+      "referents": [
+        "campagne-cotre-l-austerite.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.marchepourla6eme.fr/",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.mesopinions.com/Egalit%C3%A9-des-salaires-entre-les-femmes-et-les-hommes----Maintenant----petition-petitions-f17bf287632fc01d27bbb2fc073e0fea.html",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.mesopinions.com/petition/politique/liberation-wafa-charaf-detenues-leurs-opinions/13116",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.mesopinions.com/petition/politique/liberation-wafa-charaf-detenues-leurs-opinions/13116?signature-list=true",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.mesopinions.com/petition/social/egalite-salaires-entre-femmes-hommes/8441",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.nousnecederonspas.org/",
+      "kind": "lien",
+      "referents": [
+        "page-4.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.nousnecederonspas.org/refusons-la-decheance-de-nationalite-et-la-constitutionnalisation-de-letat-durgence/",
+      "kind": "lien",
+      "referents": [
+        "page-4.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.nousnecederonspas.org/wp-content/uploads/2016/01/Tract-Sortir-de-l%C3%A9tatdurgence-.pdf",
+      "kind": "lien",
+      "referents": [
+        "page-4.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.petitionduweb.com/Petition_3_suisses_non_aux_247_licenciements-10422.html",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ],
+      "status": null,
+      "error": "ConnectTimeout"
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/",
+      "kind": "lien",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/estivales-citoyennes-du-front-de-gauche/",
+      "kind": "lien",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/wp-content/uploads/2012/03/front-de-gauche-6.jpg",
+      "kind": "img",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/wp-content/uploads/2012/07/estivales600x400.jpg",
+      "kind": "img",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.stopetatdurgence.org/",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.wifeo.com/affichage-formulaire.php?pseudo_membre=katstein&idd=111162&affichage=lettresindexalpha",
+      "kind": "script",
+      "referents": [
+        "photos-egalite.php"
+      ]
+    },
+    {
+      "url": "http://www.wifeo.com/ckeditor431/plugins/showblocks/images/block_p.png",
+      "kind": "css-bg",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.wifeo.com/image_design_v3/pictos_gratuits/i/info_red.png",
+      "kind": "img",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.wifeo.com/tool/diaporamaflash/main.swf",
+      "kind": "object",
+      "referents": [
+        "travailleuses-syndicalistes-en-lutte.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.youtube.com/embed/ZPyCnHmZkbE?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.youtube.com/embed/iGGdqRgXI5k",
+      "kind": "iframe",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.youtube.com/embed/lY_1PxP0fCk?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "archives.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.youtube.com/embed/tXPdHfc0BaU?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "http://www.youtube.com/v/mkMLB5T1ZxY?version=3&feature=player_detailpage",
+      "kind": "iframe",
+      "referents": [
+        "notre-8-mars.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://8mars15h40.fr/",
+      "kind": "lien",
+      "referents": [
+        "8-mars-2018.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://c.org/756cTVpSJg",
+      "kind": "lien",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://code.jquery.com/ui/1.12.1/jquery-ui.min.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://encrypted-tbn0.google.com/images?q=tbn:ANd9GcSAXEjjBoa-ywaQcDMfLgCp8eaZ22XO9ue7d5jc1mDEwooV3GlwOg",
+      "kind": "img",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://photos.app.goo.gl/iJC4NxE58vp46mgX8",
+      "kind": "lien",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://photos.gstatic.com/media/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "soutien-au-front-de-gauche.php",
+        "8-mars-2014.php",
+        "afrique.php",
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://picasaweb.google.com/107118568106201623620/EgaliteDesSalairesEntreLesFemmesEtLesHommesMaintenantRassemblementBagnolet1112?authkey=Gv1sRgCOns6pSSvI35Vw&feat=email",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://picasaweb.google.com/s/c/bin/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "notre-8-mars.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://soundcloud.com/billie-brelok",
+      "kind": "lien",
+      "referents": [
+        "amerique-latine.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://static.googleusercontent.com/external_content/picasaweb.googleusercontent.com/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "archives.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/F_icon.svg/2000px-F_icon.svg.png",
+      "kind": "img",
+      "referents": [
+        "index.php"
+      ],
+      "status": 400
+    },
+    {
+      "url": "https://use.fontawesome.com/edacead583.js",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/8mars15h40/videos/2042215522485903/",
+      "kind": "lien",
+      "referents": [
+        "8-mars-2018.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.facebook.com/events/982173355156301/",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.facebook.com/organisation.femmes.egalite/",
+      "kind": "lien",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.grevefeministe.fr/25-novembre-2025-contre-le-patriarcat-ni-oubli-ni-silence-marchons-contre-les-violences/",
+      "kind": "lien",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.ldh-france.org/ne-es-ici-ou-venu-es-dailleurs-pour-une-france-de-liberte-degalite-et-solidarite/",
+      "kind": "lien",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.pikiz.app/",
+      "kind": "lien",
+      "referents": [
+        "palestine.php",
+        "asie.php",
+        "nos-permanences.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.pikiz.app/img/diffusion/01-160_600.png",
+      "kind": "img",
+      "referents": [
+        "palestine.php",
+        "asie.php",
+        "nos-permanences.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.pikiz.app/img/diffusion/01-728_90.png",
+      "kind": "img",
+      "referents": [
+        "palestine.php",
+        "asie.php",
+        "nos-permanences.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.wifeo.com/",
+      "kind": "lien",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.wifeo.com/favicon-defaut.ico",
+      "kind": "link",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/tool/lightbox/lightbox.css",
+      "kind": "link",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/tool/lightbox/lightbox.js",
+      "kind": "script",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/v5/img/logo-wifeo-160.svg",
+      "kind": "img",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/bootstrap4/css/bootstrap.min.css?v1",
+      "kind": "link",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/bootstrap4/override-bootstrap.min.css?v1.37",
+      "kind": "link",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/modules/diaporama/lib.min.js?v1.1",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/wifeocss/common-vz.min.css?v1.02",
+      "kind": "link",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/wifeojs/common-vz.min.js?v1.18",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.wifeo.com/wifeostatic-s3/ressources/wifeojs/masonry.min.js?v1",
+      "kind": "script",
+      "referents": [
+        "index.php",
+        "notre-plate-forme.php",
+        "de-la-coordination-lorganisation.php",
+        "notre-journal.php",
+        "sabonner.php",
+        "anciens-numros.php",
+        "supplment.php",
+        "pc-2018.php",
+        "pc-2017.php",
+        "salariees-commerce-et-services.php",
+        "vive-lapl.php",
+        "violences-faites-aux-femmes.php",
+        "ordonnances-macrons.php",
+        "mobilisations-loi-el-khomri.php",
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php",
+        "campagnes-des-travailleurs-ses-sans-papiers.php",
+        "travailleuses-syndicalistes-en-lutte.php",
+        "droits-des-femmes.php",
+        "soutien-au-front-de-gauche.php",
+        "archives.php",
+        "fh-2017.php",
+        "photos-egalite.php",
+        "histoire-du-8-mars.php",
+        "clara-zetkin.php",
+        "citations-de-clara-zetkin.php",
+        "8-mars-2018.php",
+        "8-mars-2014.php",
+        "8-mars-2013.php",
+        "notre-8-mars.php",
+        "palestine.php",
+        "afrique.php",
+        "amerique-latine.php",
+        "asie.php",
+        "nous-contacter-en-ligne.php",
+        "nos-permanences.php",
+        "adresses-des-comits.php",
+        "page-2.php",
+        "page-3.php",
+        "page-4.php",
+        "elkhomri2.php"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/embed/178M5UTVOhU?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.youtube.com/embed/QRctAM3LBzI?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "notre-plate-forme.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.youtube.com/embed/VwUr1EK6Da4?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.youtube.com/embed/_kyEeGjYy14?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    },
+    {
+      "url": "https://www.youtube.com/embed/cZxoDq-RN6U?rel=0",
+      "kind": "iframe",
+      "referents": [
+        "index.php"
+      ],
+      "status": 200
+    }
+  ],
+  "liens_externes_morts": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/F_icon.svg/2000px-F_icon.svg.png",
+      "kind": "img",
+      "referents": [
+        "index.php"
+      ],
+      "status": 400
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-19.gif",
+      "kind": "img",
+      "referents": [
+        "notre-plate-forme.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-6.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-15.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-4.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.gifs-animes.net/images-image/Alphabet/Gallery/Gallery-8.gif",
+      "kind": "img",
+      "referents": [
+        "de-la-coordination-lorganisation.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537962",
+      "kind": "lien",
+      "referents": [
+        "vive-lapl.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537729",
+      "kind": "lien",
+      "referents": [
+        "vive-lapl.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537869",
+      "kind": "lien",
+      "referents": [
+        "violences-faites-aux-femmes.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.cqfddutravail.org/",
+      "kind": "lien",
+      "referents": [
+        "mobilisations-loi-el-khomri.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.marchepourla6eme.fr/",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://feministe.appels.frontdegauche.fr/",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.petitionduweb.com/Petition_3_suisses_non_aux_247_licenciements-10422.html",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "travailleuses-syndicalistes-en-lutte.php"
+      ],
+      "status": null,
+      "error": "ConnectTimeout"
+    },
+    {
+      "url": "http://www.mesopinions.com/Egalit%C3%A9-des-salaires-entre-les-femmes-et-les-hommes----Maintenant----petition-petitions-f17bf287632fc01d27bbb2fc073e0fea.html",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://picasaweb.google.com/107118568106201623620/EgaliteDesSalairesEntreLesFemmesEtLesHommesMaintenantRassemblementBagnolet1112?authkey=Gv1sRgCOns6pSSvI35Vw&feat=email",
+      "kind": "lien",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.dailymotion.com/embed/video/x1067o8",
+      "kind": "iframe",
+      "referents": [
+        "campagne-pour-laumentation-des-salaires-des-metiers-feminises.php",
+        "campagne-cotre-l-austerite.php"
+      ],
+      "status": 403
+    },
+    {
+      "url": "http://picasaweb.google.fr/s/c/bin/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "campagnes-des-travailleurs-ses-sans-papiers.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/estivales-citoyennes-du-front-de-gauche/",
+      "kind": "lien",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/wp-content/uploads/2012/03/front-de-gauche-6.jpg",
+      "kind": "img",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.placeaupeuple2012.fr/wp-content/uploads/2012/07/estivales600x400.jpg",
+      "kind": "img",
+      "referents": [
+        "soutien-au-front-de-gauche.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537107",
+      "kind": "lien",
+      "referents": [
+        "archives.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.collectif-maternite-des-lilas.org/",
+      "kind": "lien",
+      "referents": [
+        "archives.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://mypicpals.com/slideshow.swf",
+      "kind": "embed",
+      "referents": [
+        "archives.php",
+        "photos-egalite.php",
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536129",
+      "kind": "lien",
+      "referents": [
+        "photos-egalite.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=538223",
+      "kind": "lien",
+      "referents": [
+        "8-mars-2018.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://www.confemec.org/",
+      "kind": "lien",
+      "referents": [
+        "amerique-latine.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://s688668789.onlinehome.fr/videos",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537638",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537639",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537640",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=537644",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536913",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536846",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536848",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536826",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://mypicpals.com/view.php?sid=536768",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": 404
+    },
+    {
+      "url": "http://collectifantiguerre.org/spip.php?rubrique12&lang=fr",
+      "kind": "lien",
+      "referents": [
+        "page-2.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://file:///Users/katmich/Downloads/CN%20AppelManif-AveclesGrecs15Fe%20vrier.pdf",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.collectif3a.org/?p=227",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.collectif3a.org/?page_id=153",
+      "kind": "lien",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "http://www.dailymotion.com/embed/video/x2ev8b0?hideInfos=1",
+      "kind": "iframe",
+      "referents": [
+        "page-3.php"
+      ],
+      "status": 403
+    }
+  ]
+}
