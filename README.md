@@ -114,7 +114,22 @@ docker compose logs -f app        # vérifier que tout démarre bien
 
 Les volumes `db_data` et `media` sont conservés entre les mises à jour. Encore une fois : **jamais `down -v`**.
 
-## 6. Développement
+## 6. Démo en ligne (GitHub Pages)
+
+En attendant un vrai hébergement, une **copie statique** du site est publiée sur <https://jxouille.github.io/FemmeEgalite/> :
+
+- le site public, identique à la vraie application (recherche et menu mobile refaits en petit JavaScript) ;
+- une **copie navigable de l'administration** (compte éditrice) sous `/admin-demo/connexion/` : on clique d'écran en écran, mais rien n'est enregistré ;
+- ni le guide ni la documentation ne sont publiés.
+
+Pour la régénérer et la republier (le site doit tourner : `docker compose up -d`) :
+
+```bash
+npx playwright install --with-deps chromium   # une seule fois
+bash scripts/static/export.sh --publier       # génère build/static puis publie la branche gh-pages
+```
+
+## 7. Développement
 
 ```bash
 docker compose up -d db                  # seulement la base
