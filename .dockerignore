@@ -1,0 +1,12 @@
+.git
+.next
+node_modules
+.venv
+backup
+migration
+media
+sauvegardes
+*.log
+.env
+.env.*
+!.env.example
