@@ -4,6 +4,8 @@ Ce guide explique, pas à pas, comment faire vivre le site : écrire des article
 
 Pas d'inquiétude : **rien n'est visible par le public tant que vous n'avez pas cliqué sur « Publier les modifications »**. Vous pouvez essayer sans risque.
 
+Ce guide est toujours à portée de main dans l'administration : lien **📖 Guide d'utilisation** en bas du menu de gauche, ou tuile du même nom sur le tableau de bord.
+
 ---
 
 ## Sommaire

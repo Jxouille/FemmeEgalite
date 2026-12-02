@@ -27,13 +27,14 @@ export async function Bienvenue({ payload, user }: ServerProps) {
     ['🏠', 'Organiser la page d’accueil', '/admin/globals/accueil'],
     ['🧭', 'Modifier le menu', '/admin/globals/navigation'],
     ['🖼️', 'Ajouter une image ou un PDF', '/admin/collections/media/create'],
+    ['📖', 'Lire le guide d’utilisation', '/admin/guide'],
     ['🌐', 'Voir le site', '/'],
   ]
   return (
     <div style={{ marginBottom: '2rem' }}>
       <h2 style={{ marginBottom: '.5rem' }}>Bonjour{prenom ? ` ${prenom}` : ''} 👋</h2>
       <p style={{ marginBottom: '1rem', opacity: 0.8 }}>
-        Que voulez-vous faire ? Le guide complet se trouve dans le fichier GUIDE-EDITRICE.
+        Que voulez-vous faire ? En cas de doute, ouvrez le <a href="/admin/guide">📖 guide d’utilisation</a>.
       </p>
       <div
         style={{

@@ -22,6 +22,8 @@ RUN addgroup --system --gid 1001 nodejs && adduser --system --uid 1001 nextjs
 COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+# Documentation affichée dans l'onglet « Guide » de l'administration
+COPY --from=builder /app/GUIDE-EDITRICE.md /app/README.md /app/DECISIONS.md ./docs/
 # Dossier des fichiers envoyés (monté sur le volume « media »)
 RUN mkdir -p /app/media && chown -R nextjs:nodejs /app/media
 USER nextjs

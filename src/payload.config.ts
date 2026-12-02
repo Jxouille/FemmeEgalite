@@ -26,10 +26,19 @@ export default buildConfig({
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
     meta: {
-      titleSuffix: ' — Femmes Égalité (administration)',
+      title: 'Administration',
+      titleSuffix: ' — Femmes Égalité',
     },
     components: {
       beforeDashboard: ['/components/admin/Bienvenue#Bienvenue'],
+      afterNavLinks: ['/components/admin/GuideNavLink#GuideNavLink'],
+      views: {
+        guide: {
+          Component: '/components/admin/GuideView#GuideView',
+          path: '/guide',
+          meta: { title: 'Guide d’utilisation' },
+        },
+      },
     },
     livePreview: {
       breakpoints: [

@@ -1,0 +1,121 @@
+/* Personnalisations de l'administration Femmes Égalité */
+
+.guide-lien-nav {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1rem 0 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--theme-elevation-100);
+  color: var(--theme-text);
+}
+.guide-lien-nav:hover {
+  background: var(--theme-elevation-150);
+}
+
+.guide {
+  max-width: 920px;
+  padding-bottom: 4rem;
+}
+.guide__titre {
+  margin-bottom: 1rem;
+}
+.guide__onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--theme-elevation-150);
+  padding-bottom: 0.75rem;
+}
+.guide__onglets a {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  text-decoration: none;
+  background: var(--theme-elevation-50);
+  color: var(--theme-text);
+  font-weight: 600;
+}
+.guide__onglets a.est-actif {
+  background: var(--theme-success-500, #6d1a7e);
+  color: #fff;
+}
+
+.guide-md {
+  font-size: 1rem;
+  line-height: 1.65;
+  h1,
+  h2,
+  h3 {
+    margin: 2rem 0 0.75rem;
+    scroll-margin-top: 80px;
+  }
+  h1 {
+    font-size: 1.9rem;
+  }
+  h2 {
+    font-size: 1.45rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--theme-elevation-100);
+  }
+  h3 {
+    font-size: 1.15rem;
+  }
+  p,
+  ul,
+  ol {
+    margin: 0 0 1rem;
+  }
+  li {
+    margin-bottom: 0.3rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+  }
+  th,
+  td {
+    border: 1px solid var(--theme-elevation-150);
+    padding: 0.5rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--theme-elevation-50);
+  }
+  code {
+    background: var(--theme-elevation-100);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  pre {
+    background: var(--theme-elevation-50);
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    code {
+      background: none;
+      padding: 0;
+    }
+  }
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--theme-warning-500, #c58a00);
+    background: var(--theme-elevation-50);
+    border-radius: 0 6px 6px 0;
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--theme-elevation-150);
+    margin: 2rem 0;
+  }
+}
