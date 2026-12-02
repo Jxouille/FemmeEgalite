@@ -16,6 +16,7 @@ import { Navigation } from './globals/Navigation'
 import { Parametres } from './globals/Parametres'
 import { migrations } from './migrations'
 import { seedComptes } from './seed/admin'
+import { planifierNettoyage } from './seed/nettoyage'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -28,10 +29,16 @@ export default buildConfig({
     meta: {
       title: 'Administration',
       titleSuffix: ' — Femmes Égalité',
+      icons: [{ rel: 'icon', type: 'image/png', url: '/logo-femmes-egalite.png' }],
+      openGraph: { siteName: 'Femmes Égalité — administration' },
     },
     components: {
       beforeDashboard: ['/components/admin/Bienvenue#Bienvenue'],
       afterNavLinks: ['/components/admin/GuideNavLink#GuideNavLink'],
+      graphics: {
+        Logo: '/components/admin/Marque#Logo',
+        Icon: '/components/admin/Marque#Icone',
+      },
       views: {
         guide: {
           Component: '/components/admin/GuideView#GuideView',
@@ -71,5 +78,7 @@ export default buildConfig({
   upload: { limits: { fileSize: 50_000_000 } },
   onInit: async (payload) => {
     await seedComptes(payload)
+    // pas de tâche de fond pendant les commandes en ligne (migrations, génération de types…)
+    if (process.env.NEXT_RUNTIME || process.env.NODE_ENV === 'production') planifierNettoyage(payload)
   },
 })

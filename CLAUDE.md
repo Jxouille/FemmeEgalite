@@ -40,7 +40,7 @@ bash scripts/static/export.sh         # version statique de démo (GitHub Pages)
 
 Après un changement de schéma : `npm run payload migrate:create <nom>`, `npm run generate:types` et, si un composant d'admin a été ajouté, `npm run generate:importmap`. En production, les migrations sont appliquées au démarrage (`prodMigrations`) ; `push: false` partout.
 
-Comptes de test (valeurs du `.env` local) : `admin@femmes-egalite.org` / `Admin-Test-2026!` et `editrice@femmes-egalite.org` / `Editrice-Test-2026!`.
+Comptes de test : ceux définis dans le `.env` local (`ADMIN_EMAIL` / `ADMIN_PASSWORD`, `EDITRICE_EMAIL` / `EDITRICE_PASSWORD`). Le dépôt est **public** : ne jamais y écrire de mot de passe.
 
 ## Architecture
 
